@@ -1,0 +1,5 @@
+[2025-11-19 00:00:00] [✓] Fork和克隆完成: https://github.com/iflow-mcp/mcp-server-openmetadata
+[2025-11-19 00:00:01] [✓] 项目分析完成: Python项目，使用uvx打包
+[2025-11-19 00:00:02] [✓] 配置文件修改完成: pyproject.toml name改为iflow-mcp_mcp-server-openmetadata
+[2025-11-19 00:00:03] [✓] 构建完成: uv build成功
+[2025-11-19 00:00:04] [✓] 本地测试通过: MCP服务器可以正常调用list_tools
